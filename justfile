@@ -18,7 +18,7 @@ test *args:
 # Type check
 [group('dev')]
 check:
-    uv run pyright padwan_cli/
+    uv run ty check
 
 # Lint
 [group('dev')]
