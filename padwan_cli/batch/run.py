@@ -69,7 +69,7 @@ async def batch_create(
         )
         return
 
-    async with GeminiClient(model=model) as client:  # pyright: ignore[reportArgumentType]
+    async with GeminiClient(model=model) as client:
         console.print(f"Creating batch with {len(requests)} requests...")
         job = await client.create_batch(requests, display_name=name)
         console.print("[green]Batch created:[/green]")

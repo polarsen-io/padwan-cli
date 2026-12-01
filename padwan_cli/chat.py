@@ -4,7 +4,7 @@ import mimetypes
 import time
 from contextlib import contextmanager
 from pathlib import Path
-from typing import Any, cast, get_args
+from typing import Any, get_args
 
 from piou import Option, CommandGroup
 from piou.tui import PromptStyle, TuiContext, TuiOption
@@ -107,7 +107,7 @@ _KIND_LABELS = {"image": "images", "audio": "audio", "text": "files"}
 def _audio_fmt(path: Path) -> AudioFormat | None:
     """Derive the audio format from the file extension, if it is a known one."""
     fmt = path.suffix.removeprefix(".").lower()
-    return cast(AudioFormat, fmt) if fmt in _AUDIO_FORMATS else None
+    return fmt if fmt in _AUDIO_FORMATS else None
 
 
 def _unsupported_warning(
