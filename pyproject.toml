@@ -18,7 +18,7 @@ classifiers = [
 ]
 dependencies = [
     "padwan-ai[realtime]>=0.18.0",
-    "piou[tui]>=0.38.3",
+    "piou[tui]>=0.38.4",
     "tracktolib>=1.4.1",
 ]
 
@@ -33,8 +33,8 @@ voice = ["sounddevice>=0.5.6"]
 # `--trace otlp`: OTel instrumentation with an OTLP exporter.
 otel = [
     "padwan-ai[otel]>=0.18.0",
-    "opentelemetry-sdk>=1.45.2",
-    "opentelemetry-exporter-otlp>=1.45.2",
+    "opentelemetry-sdk>=1.46.1",
+    "opentelemetry-exporter-otlp>=1.46.1",
 ]
 # `--trace langfuse`: OTel instrumentation with the Langfuse adapter.
 langfuse = ["padwan-ai[langfuse]>=0.18.0"]
@@ -44,7 +44,7 @@ padwan-cli = "padwan_cli:main_tui"
 padwan-talk = "padwan_cli.talk:main"
 
 [build-system]
-requires = ["uv_build>=0.13.8,<0.13.9"]
+requires = ["uv_build>=0.13.13,<0.13.14"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
@@ -52,23 +52,23 @@ module-root = ""
 
 [dependency-groups]
 dev = [
-    "piou[tui-reload]>=0.38.3",
-    "ty>=1.0.0",
+    "piou[tui-reload]>=0.38.4",
+    "ty>=1.3.0",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.17.5",
+    "ruff>=0.17.6",
     # keep the otel, langfuse and voice extras type-checkable/testable in dev
     "sounddevice>=0.5.6",
     "padwan-ai[langfuse]>=0.18.0",
-    "opentelemetry-sdk>=1.45.2",
-    "opentelemetry-exporter-otlp>=1.45.2",
+    "opentelemetry-sdk>=1.46.1",
+    "opentelemetry-exporter-otlp>=1.46.1",
 ]
 docs = [
-    "zensical>=0.1.1",
+    "zensical>=0.1.6",
 ]
 bump = [
-    "commitizen>=4.19.3",
+    "commitizen>=4.20.1",
 ]
 
 [tool.commitizen]
