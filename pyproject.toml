@@ -47,6 +47,10 @@ padwan-talk = "padwan_cli.talk:main"
 requires = ["uv_build>=0.13.8,<0.13.9"]
 build-backend = "uv_build"
 
+[tool.uv]
+exclude-newer = "3 days"  # keep in sync with Renovate minimumReleaseAge
+exclude-newer-package = { padwan-ai = "1 day", piou = "1 day" }
+
 [tool.uv.build-backend]
 module-root = ""
 
