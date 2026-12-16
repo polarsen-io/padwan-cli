@@ -2,6 +2,14 @@ version = 1
 revision = 5
 requires-python = ">=3.15.2"
 
+[options]
+exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for backwards compatibility when using relative exclude-newer values.
+exclude-newer-span = "P3D"
+
+[options.exclude-newer-package]
+padwan-ai = { timestamp = "0001-01-01T00:00:00Z", span = "P1D" }
+piou = { timestamp = "0001-01-01T00:00:00Z", span = "P1D" }
+
 [[package]]
 name = "annotated-types"
 version = "0.8.0"
