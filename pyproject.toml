@@ -8,7 +8,7 @@ license-files = ["LICENSE"]
 authors = [
     { email = "julien.brayere@polarsen.io" }
 ]
-requires-python = ">=3.15.2"
+requires-python = ">=3.15.3"
 classifiers = [
     "Environment :: Console",
     "License :: OSI Approved :: MIT License",
