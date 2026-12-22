@@ -1,3 +1,9 @@
+## 0.6.8 (2026-12-22)
+
+### Fix
+
+- **deps**: update non-major dependencies (#40)
+
 ## 0.6.7 (2026-12-15)
 
 ### Fix
