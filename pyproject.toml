@@ -68,7 +68,7 @@ docs = [
     "zensical>=0.1.7",
 ]
 bump = [
-    "commitizen>=4.20.1",
+    "commitizen>=4.21.0",
 ]
 
 [tool.commitizen]
