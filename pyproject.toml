@@ -65,10 +65,10 @@ dev = [
     "opentelemetry-exporter-otlp>=1.46.2",
 ]
 docs = [
-    "zensical>=0.1.7",
+    "zensical>=0.1.8",
 ]
 bump = [
-    "commitizen>=4.20.1",
+    "commitizen>=4.21.2",
 ]
 
 [tool.commitizen]
